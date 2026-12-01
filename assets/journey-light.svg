@@ -104,6 +104,7 @@
     <rect x="792" y="117" width="20" height="55" fill="#af6434" shape-rendering="crispEdges"/>
     <rect x="792" y="117" width="20" height="5" fill="#c38b67" shape-rendering="crispEdges"/>
   </g>
+  
   <text x="708" y="54" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10"
     fill="#55503f">peak 165 · Oct 2026</text>
 
