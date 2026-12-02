@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-01T08:39:07.672Z",
+  "refreshedAt": "2026-12-02T15:13:59.839Z",
   "stale": [],
   "activity": {
     "total": 0,
@@ -87,7 +87,7 @@
   "latestPost": null,
   "site": {
     "status": 200,
-    "ms": 593
+    "ms": 300
   },
   "streak": 0,
   "total": 374
