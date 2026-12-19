@@ -1,16 +1,16 @@
 {
-  "refreshedAt": "2026-12-18T22:16:24.295Z",
+  "refreshedAt": "2026-12-19T21:33:44.635Z",
   "stale": [],
   "activity": {
-    "total": 28,
+    "total": 41,
     "daily": [
-      0,
       1,
       0,
       0,
       0,
       6,
-      21
+      21,
+      13
     ]
   },
   "github": {
@@ -23,19 +23,19 @@
         "count": 11
       },
       {
-        "name": "JavaScript",
+        "name": "HTML",
         "count": 4
       },
       {
-        "name": "HTML",
-        "count": 3
+        "name": "JavaScript",
+        "count": 4
       },
       {
         "name": "Python",
         "count": 2
       },
       {
-        "name": "TypeScript",
+        "name": "Swift",
         "count": 2
       }
     ],
@@ -79,16 +79,16 @@
     ]
   },
   "lastPush": {
-    "repo": "code0-flask-exploration",
+    "repo": "spendwise",
     "message": null,
     "kind": "push",
-    "at": "2026-12-17T08:02:03Z"
+    "at": "2026-12-18T16:24:18Z"
   },
   "latestPost": null,
   "site": {
     "status": 200,
-    "ms": 390
+    "ms": 719
   },
-  "streak": 2,
-  "total": 469
+  "streak": 3,
+  "total": 482
 }
