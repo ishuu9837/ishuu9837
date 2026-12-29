@@ -7,7 +7,7 @@
   <code><a href="https://ishuu.me">portfolio</a></code> &nbsp;
   <code><a href="https://www.linkedin.com/in/eswar854/">linkedin</a></code> &nbsp;
   <code><a href="https://www.instagram.com/ishuu.me/">instagram</a></code> &nbsp;
-  <code><a href="https://github.com/ishuu9837">github</a></code> &nbsp;
+  <code><a href="https://github.com/ishuu-me">github</a></code> &nbsp;
   <code><a href="mailto:founder@ishuu.me">email</a></code>
 </p>
 
@@ -36,16 +36,16 @@
 
 | Project | | What it is |
 | :-- | --: | :-- |
-| **[Llama 3.2 Finance QA](https://github.com/ishuu9837/Fine-tuning-Llama-3.2)** | [repo](https://github.com/ishuu9837/Fine-tuning-Llama-3.2) | LoRA fine-tuning with a base-vs-fine-tuned comparison: answer token F1 21.03% → 39.18% on 50 mixed finance/general test examples. |
-| **[Miracle](https://github.com/ishuu9837/miracle)** | [live](https://miracle-three-rho.vercel.app/) · [repo](https://github.com/ishuu9837/miracle) | Free, open-source, privacy-first desktop file converter for macOS and Windows. Converts images, documents, PDFs, audio, video and archives locally without uploading files to servers. Features a Shift-triggered conversion wheel, drag-and-drop interactions and offline processing. Built with Swift, SwiftUI and AppKit for macOS; C#, WPF and .NET 10 for Windows (x64/ARM64). MIT licensed. |
+| **[Llama 3.2 Finance QA](https://github.com/ishuu-me/Fine-tuning-Llama-3.2)** | [repo](https://github.com/ishuu-me/Fine-tuning-Llama-3.2) | LoRA fine-tuning with a base-vs-fine-tuned comparison: answer token F1 21.03% → 39.18% on 50 mixed finance/general test examples. |
+| **[Miracle](https://github.com/ishuu-me/miracle)** | [live](https://miracle-three-rho.vercel.app/) · [repo](https://github.com/ishuu-me/miracle) | Free, open-source, privacy-first desktop file converter for macOS and Windows. Converts images, documents, PDFs, audio, video and archives locally without uploading files to servers. Features a Shift-triggered conversion wheel, drag-and-drop interactions and offline processing. Built with Swift, SwiftUI and AppKit for macOS; C#, WPF and .NET 10 for Windows (x64/ARM64). MIT licensed. |
 | **Few-shot histopathology** | 🔬 | M.Tech research, in progress. Cross-domain few-shot classification of breast histopathology images: multi-scale CNN features and multi-head self-attention, adapted with MAML. BreaKHis to BACH, in PyTorch. |
-| **[EduSentinel](https://edusentinel.vercel.app)** | [live](https://edusentinel.vercel.app) · [repo](https://github.com/ishuu9837/edusentinel) | NumPy autoencoder that flags abnormal learning behaviour across 8 LMS features. 88.42% accuracy, 94.52% ROC-AUC, 76.67% recall on 1,019 records (including training data). Next.js demo with trained-model inference. |
-| **[Galaxy Glide](https://github.com/ishuu9837/GALAXY-GLIDE)** | [live](https://galaxy-glide.vercel.app) | Responsive interactive front end in HTML, CSS and JavaScript. 40% faster page load, 35% higher engagement. |
+| **[EduSentinel](https://edusentinel.vercel.app)** | [live](https://edusentinel.vercel.app) · [repo](https://github.com/ishuu-me/edusentinel) | NumPy autoencoder that flags abnormal learning behaviour across 8 LMS features. 88.42% accuracy, 94.52% ROC-AUC, 76.67% recall on 1,019 records (including training data). Next.js demo with trained-model inference. |
+| **[Galaxy Glide](https://github.com/ishuu-me/GALAXY-GLIDE)** | [live](https://galaxy-glide.vercel.app) | Responsive interactive front end in HTML, CSS and JavaScript. 40% faster page load, 35% higher engagement. |
 | **[Smart Energy Grids](https://smart-energy-grid-app.vercel.app)** | [live](https://smart-energy-grid-app.vercel.app) | Demand forecasting and adaptive grid control with LSTM and big data, plus an interactive energy-balance demo. |
 | **[MRS by Letterboxd](https://movie-recommendation-using-letterbo.vercel.app)** | [live](https://movie-recommendation-using-letterbo.vercel.app) | Film recommender with genre encoding and cosine similarity. Filters for title, language, year and genre. |
 | **Heart Disease Prediction** | | Deep autoencoder on the UCI Heart Disease dataset, 96.3% accuracy. L1/L2 regularisation, dropout, threshold tuning, class-imbalance handling. |
-| **[Image Colourisation](https://github.com/ishuu9837/IMAGE-COLORIZATION)** | [repo](https://github.com/ishuu9837/IMAGE-COLORIZATION) | U-Net convolutional autoencoder in LAB colour space on CIFAR-10 with VGG perceptual loss. Migrated from TensorFlow to PyTorch. |
-| **[Real-Time Face Detection](https://github.com/ishuu9837/REAL-TIME-FACE-DETECTION)** | [repo](https://github.com/ishuu9837/REAL-TIME-FACE-DETECTION) | OpenCV pipeline storing detected faces in MongoDB. 1,000+ FPS, 30% speed boost. |
+| **[Image Colourisation](https://github.com/ishuu-me/IMAGE-COLORIZATION)** | [repo](https://github.com/ishuu-me/IMAGE-COLORIZATION) | U-Net convolutional autoencoder in LAB colour space on CIFAR-10 with VGG perceptual loss. Migrated from TensorFlow to PyTorch. |
+| **[Real-Time Face Detection](https://github.com/ishuu-me/REAL-TIME-FACE-DETECTION)** | [repo](https://github.com/ishuu-me/REAL-TIME-FACE-DETECTION) | OpenCV pipeline storing detected faces in MongoDB. 1,000+ FPS, 30% speed boost. |
 
 ## Toolkit
 
@@ -144,7 +144,7 @@ Cross-domain few-shot learning (CD-FSL) research using a planned multi-scale con
   <a href="https://ishuu.me"><b>ishuu.me</b></a> ·
   <a href="mailto:founder@ishuu.me">founder@ishuu.me</a> ·
   <a href="https://www.linkedin.com/in/eswar854/">LinkedIn</a> ·
-  <a href="https://github.com/ishuu9837">GitHub</a> ·
+  <a href="https://github.com/ishuu-me">GitHub</a> ·
   <a href="https://www.instagram.com/ishuu.me/">Instagram</a>
 </p>
 
